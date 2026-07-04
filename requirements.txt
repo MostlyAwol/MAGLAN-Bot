@@ -1,0 +1,6 @@
+discord
+fastapi
+uvicorn
+python-dotenv
+aiosqlite
+jinja2
